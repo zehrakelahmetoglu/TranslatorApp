@@ -1,4 +1,4 @@
-🌍 WinForms Çok Dilli Çeviri Uygulaması
+🌍 **WinForms Çok Dilli Çeviri Uygulaması**
 
 Bu proje, C# ve Windows Forms (WinForms) kullanılarak geliştirilmiş basit bir çok dilli metin çeviri uygulamasıdır.
 Uygulama, ücretsiz ve API anahtarı gerektirmeyen MyMemory Translate API kullanarak metin çevirisi yapmaktadır.
